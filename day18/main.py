@@ -1,22 +1,18 @@
-from turtle import Turtle, Screen, Screen
+# from turtle import Turtle, Screen, Screen
+#
+# tim = Turtle()
+# tim.shape("turtle")
+# tim.color("red")
+# tim.forward(100)
+# tim.right(90)
+# tim.forward(100)
+# tim.right(90)
+# tim.forward(100)
+# tim.right(90)
+# tim.forward(100)
+# tim.right(90)
+#
+# screen = Screen()
+# screen.exitonclick()
 
-timmy_the_turtle = Turtle()
-timmy_the_turtle.shape("turtle")
-timmy_the_turtle.color("red")
-timmy_the_turtle.forward(100)
-timmy_the_turtle.right(90)
-
-
-
-
-
-
-
-
-
-
-
-
-
-screen = Screen()
-screen.exitonclick()
+import heroes
